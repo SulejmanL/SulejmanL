@@ -54,6 +54,6 @@ I sit at the intersection of **SaaS Support Operations** and **AI / Workflow Eng
 
 ### Get in Touch
 
-- **Email:** [hello@pixelflow.cloud](mailto:hello@pixelflow.cloud)
+- **Email:** [sulejmanlekovic@hotmail.com](mailto:sulejmanlekovic@hotmail.com)
 - **LinkedIn:** [linkedin.com/in/ai-automation-and-support-operations-specialist](https://www.linkedin.com/in/ai-automation-and-support-operations-specialist/)
 - **Location:** Based in Serbia · Working remotely with SaaS teams worldwide
